@@ -221,25 +221,6 @@ You can modify these parameters in `APP.py`:
 
 ---
 
-## 📝 Requirements
-
-```
-langchain==0.1.17
-langchain-community==0.0.38
-langchain-huggingface==0.0.3
-langchain-core==0.1.52
-streamlit==1.54.0
-groq==0.37.1
-pypdf==5.4.0
-sentence-transformers==5.2.3
-faiss-cpu==1.13.2
-python-dotenv==1.2.2
-numpy==1.26.4
-pydantic==2.12.5
-```
-
----
-
 ## 🤝 Contributing
 
 Contributions are welcome! Here's how you can help:
@@ -252,31 +233,12 @@ Contributions are welcome! Here's how you can help:
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
----
-
 ## 📧 Contact
 
 **Developed by:**  
-**Ahmad Raja Khan, Nirabhay Singh Rathod, Aman Bansal**
+**  Nirabhay Singh Rathod  **
 
-📧 **Email:** ahmadrajak0011@gmail
-
-🔗 **GitHub:** [Your GitHub Profile](https://github.com/00Raja11)
-
-🌐 **Project Link:** [https://github.com/00Raja11/Rag_legal_chatbot](https://github.com/yourusername/legal-rag-chatbot)
-
----
-
-## 🙏 Acknowledgments
-
-- [LangChain](https://langchain.com/) for the amazing RAG framework
-- [Groq](https://groq.com/) for providing fast LLM inference
-- [Streamlit](https://streamlit.io/) for the easy-to-use web framework
-- [HuggingFace](https://huggingface.co/) for embedding models
+📧 **Email:** nirbhay105633016@gmail.com
 
 ---
 
@@ -292,11 +254,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-<div align="center">
-  
-**Made with ❤️ for Legal Tech**
-
-⭐ Star this repo if you found it helpful!
-
-</div>
-```
+   
